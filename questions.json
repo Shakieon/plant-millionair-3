@@ -1,0 +1,522 @@
+[
+  {
+    "id": 1,
+    "category": "Basic",
+    "diagram": "healthy",
+    "question": "What do we call the air, land, water, plants, and animals around us?",
+    "options": [
+      "classroom",
+      "environment",
+      "machine",
+      "weather"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "category": "Basic",
+    "diagram": "pollution",
+    "question": "When smoke, garbage, or chemicals make nature dirty, this is called:",
+    "options": [
+      "planting",
+      "pollution",
+      "watering",
+      "recycling"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "category": "Basic",
+    "diagram": "ecosystem",
+    "question": "An ecosystem is a place where living things and ______ work together.",
+    "options": [
+      "pencils",
+      "nonliving things",
+      "books",
+      "toys"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "category": "Basic",
+    "diagram": "ecosystem",
+    "question": "Which of these is a living thing in an ecosystem?",
+    "options": [
+      "rock",
+      "river",
+      "bird",
+      "sunlight"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 5,
+    "category": "Basic",
+    "diagram": "ecosystem",
+    "question": "Which of these is a nonliving thing in an ecosystem?",
+    "options": [
+      "frog",
+      "tree",
+      "fish",
+      "soil"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 6,
+    "category": "Basic",
+    "diagram": "conservation",
+    "question": "Keeping nature safe and protected is called:",
+    "options": [
+      "destruction",
+      "conservation",
+      "pollution",
+      "burning"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 7,
+    "category": "Basic",
+    "diagram": "conservation",
+    "question": "Which action helps protect the environment?",
+    "options": [
+      "throwing bottles in river",
+      "cutting all trees",
+      "recycling plastic",
+      "burning garbage"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 8,
+    "category": "Basic",
+    "diagram": "ecosystem",
+    "question": "Plants and animals depend on a healthy:",
+    "options": [
+      "playground",
+      "ecosystem",
+      "television",
+      "notebook"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 9,
+    "category": "Scenario",
+    "diagram": "waterpollution",
+    "question": "Jamal throws a juice box into the river after lunch. What problem is Jamal causing?",
+    "options": [
+      "conservation",
+      "pollution",
+      "recycling",
+      "planting"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "category": "Scenario",
+    "diagram": "airpollution",
+    "question": "A factory nearby sends dark smoke into the sky every day. Which part of the environment is becoming dirty?",
+    "options": [
+      "air",
+      "roots",
+      "soil only",
+      "playground only"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 11,
+    "category": "Scenario",
+    "diagram": "deforestation",
+    "question": "Mia sees workers cutting down many trees in a forest. What may happen to the animals living there?",
+    "options": [
+      "they get new toys",
+      "they lose their habitat",
+      "they grow faster",
+      "they become rivers"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 12,
+    "category": "Scenario",
+    "diagram": "waterpollution",
+    "question": "After people dump garbage on the beach, dead fish begin washing ashore. What is the main cause?",
+    "options": [
+      "clean water",
+      "pollution",
+      "recycling",
+      "sunlight"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 13,
+    "category": "Scenario",
+    "diagram": "planting",
+    "question": "A class plants ten young trees around the school. This action helps the environment by:",
+    "options": [
+      "making more litter",
+      "improving conservation",
+      "dirtying rivers",
+      "harming animals"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "category": "Scenario",
+    "diagram": "waterwaste",
+    "question": "Sara leaves the water pipe running while brushing her teeth. What important resource is being wasted?",
+    "options": [
+      "oil",
+      "water",
+      "sand",
+      "smoke"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 15,
+    "category": "Scenario",
+    "diagram": "airpollution",
+    "question": "A boy burns plastic and old garbage behind his house. Which problem can this cause?",
+    "options": [
+      "cleaner air",
+      "smoke pollution",
+      "more trees",
+      "healthy fish"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "category": "Scenario",
+    "diagram": "recycling",
+    "question": "At the park, bins are labeled paper, plastic, and glass. What good habit are these bins teaching?",
+    "options": [
+      "littering",
+      "recycling",
+      "cutting trees",
+      "wasting water"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 17,
+    "category": "Scenario",
+    "diagram": "waterpollution",
+    "question": "Heavy garbage is dumped in a pond where frogs once lived. What may happen to the frogs?",
+    "options": [
+      "habitat becomes unsafe",
+      "they grow wings",
+      "they make paper",
+      "pond gets cleaner"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "category": "Scenario",
+    "diagram": "cleanup",
+    "question": "Children join together to clean bottles and cans from a riverbank. This is an example of:",
+    "options": [
+      "pollution",
+      "conservation",
+      "destruction",
+      "smoke making"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "category": "Cause and Effect",
+    "diagram": "waterpollution",
+    "question": "If people continue throwing garbage into rivers, the water will become:",
+    "options": [
+      "cleaner",
+      "polluted",
+      "sweeter",
+      "colder only"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "category": "Cause and Effect",
+    "diagram": "deforestation",
+    "question": "Cutting down too many trees can cause animals to:",
+    "options": [
+      "lose homes",
+      "build houses",
+      "make clouds",
+      "grow books"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 21,
+    "category": "Cause and Effect",
+    "diagram": "planting",
+    "question": "Planting more trees helps the environment because trees:",
+    "options": [
+      "make litter",
+      "provide oxygen and shelter",
+      "poison rivers",
+      "burn faster"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "category": "Cause and Effect",
+    "diagram": "recycling",
+    "question": "Which action is better for conservation?",
+    "options": [
+      "dumping oil in sea",
+      "recycling bottles",
+      "burning plastic",
+      "littering roadside"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "category": "Cause and Effect",
+    "diagram": "beach",
+    "question": "A dirty beach and a clean beach are compared. Which beach is safer for sea animals?",
+    "options": [
+      "dirty beach",
+      "clean beach",
+      "both same",
+      "neither"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "category": "Cause and Effect",
+    "diagram": "airpollution",
+    "question": "When smoke fills the air from burning garbage, people may have:",
+    "options": [
+      "cleaner lungs",
+      "breathing problems",
+      "greener grass",
+      "more rainbows"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "category": "Cause and Effect",
+    "diagram": "waterwaste",
+    "question": "Saving water today helps because:",
+    "options": [
+      "water lasts longer for people and animals",
+      "rivers become smoke",
+      "fish can fly",
+      "taps grow bigger"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 26,
+    "category": "Cause and Effect",
+    "diagram": "beforeafter",
+    "question": "Which pair shows a harmful action and a helpful action?",
+    "options": [
+      "recycling / planting trees",
+      "littering / cleaning river",
+      "smoke / oxygen",
+      "soil / sunlight"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "category": "Diagram Thinking",
+    "diagram": "airpollution",
+    "question": "The diagram shows a factory with dark smoke rising into the sky. What kind of pollution is shown?",
+    "options": [
+      "water pollution",
+      "air pollution",
+      "soil planting",
+      "animal shelter"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "category": "Diagram Thinking",
+    "diagram": "waterpollution",
+    "question": "The picture shows plastic bottles floating in a river beside dead fish. What is the biggest problem?",
+    "options": [
+      "clean habitat",
+      "water pollution",
+      "tree growth",
+      "recycling"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 29,
+    "category": "Diagram Thinking",
+    "diagram": "deforestation",
+    "question": "The forest diagram shows many tree stumps and frightened birds flying away. What happened?",
+    "options": [
+      "conservation",
+      "deforestation",
+      "rainfall",
+      "planting"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 30,
+    "category": "Diagram Thinking",
+    "diagram": "ecosystem",
+    "question": "The ecosystem picture shows trees, birds, insects, water, rocks, and sunlight. Which TWO are nonliving?",
+    "options": [
+      "birds and insects",
+      "trees and birds",
+      "water and rocks",
+      "insects and trees"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 31,
+    "category": "Diagram Thinking",
+    "diagram": "recycling",
+    "question": "The poster shows children putting paper, cans, and bottles into labeled bins. Which habit is shown?",
+    "options": [
+      "littering",
+      "recycling",
+      "burning",
+      "dumping"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "category": "Diagram Thinking",
+    "diagram": "beach",
+    "question": "The beach image shows one side covered with trash and the other side cleaned by volunteers. Which side is better for turtles?",
+    "options": [
+      "trash side",
+      "clean side",
+      "both same",
+      "neither"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 33,
+    "category": "Diagram Thinking",
+    "diagram": "waterwaste",
+    "question": "The diagram shows a dripping tap left open with water running away. What resource is being wasted?",
+    "options": [
+      "smoke",
+      "soil",
+      "water",
+      "leaves"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 34,
+    "category": "Diagram Thinking",
+    "diagram": "planting",
+    "question": "The picture shows children planting seedlings in empty land. This action is helping to:",
+    "options": [
+      "destroy habitat",
+      "conserve environment",
+      "pollute river",
+      "burn plastic"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 35,
+    "category": "CPEA Reasoning",
+    "diagram": "deforestation",
+    "question": "If people continue cutting down forests, what is one long-term result?",
+    "options": [
+      "more habitats for animals",
+      "fewer homes for wildlife",
+      "cleaner rivers",
+      "more oxygen tanks"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "category": "CPEA Reasoning",
+    "diagram": "waterpollution",
+    "question": "A town keeps dumping garbage into the sea. Which group will suffer most first?",
+    "options": [
+      "sea animals",
+      "mountain rocks",
+      "classroom desks",
+      "clouds"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "category": "CPEA Reasoning",
+    "diagram": "recycling",
+    "question": "Why is recycling plastic better than burning it?",
+    "options": [
+      "it causes more smoke",
+      "it reduces pollution",
+      "it cuts more trees",
+      "it wastes water"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 38,
+    "category": "CPEA Reasoning",
+    "diagram": "cleanup",
+    "question": "A village wants to protect its river. Which plan is the BEST choice?",
+    "options": [
+      "throw bottles far away",
+      "stop dumping waste and clean riverbanks",
+      "burn garbage near water",
+      "cut riverside trees"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "category": "CPEA Reasoning",
+    "diagram": "ecosystem",
+    "question": "Why do healthy ecosystems help both plants and animals survive?",
+    "options": [
+      "they provide clean habitats and resources",
+      "they make televisions work",
+      "they stop all rain",
+      "they build roads"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 40,
+    "category": "CPEA Reasoning",
+    "diagram": "healthy",
+    "question": "A teacher says, “The Earth gives us life, but people must care for it.” What lesson is the teacher teaching?",
+    "options": [
+      "pollution is helpful",
+      "conservation is everyone’s job",
+      "trees are toys",
+      "smoke cleans air"
+    ],
+    "answer": 1
+  }
+]

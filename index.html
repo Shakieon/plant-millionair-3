@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saving Our Changing Environment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="startScreen" class="screen active">
+    <div class="start-card">
+      <div class="badge">CPEA Science • Environment + Conservation</div>
+      <h1>🌍 Saving Our Changing Environment</h1>
+      <p>Answer 40 questions, study the diagrams, and protect the ecosystem.</p>
+      <div class="controls">
+        <label><input id="soundToggle" type="checkbox" checked /> Sound</label>
+        <label><input id="calmToggle" type="checkbox" /> Calm Mode</label>
+      </div>
+      <button class="primary big" onclick="startGame()">▶ Start Game</button>
+    </div>
+  </section>
+
+  <section id="gameScreen" class="screen">
+    <header class="topbar">
+      <div class="title">🌍 Environment Challenge</div>
+      <div class="stats">
+        <span>Question <b id="qNum">1</b>/40</span>
+        <span>Score <b id="score">0</b></span>
+        <span>Best <b id="best">0</b></span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="main-panel">
+        <div class="focus" id="focusText">Study the diagram. Read carefully. Choose one answer.</div>
+        <div class="lifelines">
+          <button id="fiftyBtn" onclick="useFifty()">50:50</button>
+          <button id="hintBtn" onclick="useHint()">💡 Hint</button>
+          <button id="skipBtn" onclick="useSkip()">⏭ Skip</button>
+          <button onclick="toggleSound()" id="soundBtn">🔊 Sound</button>
+        </div>
+        <div class="timer-wrap"><div id="timerBar"></div></div>
+        <div id="category" class="category">Basic</div>
+        <div id="diagram" class="diagram"></div>
+        <div id="question" class="question"></div>
+        <div id="options" class="options"></div>
+        <div id="feedback" class="feedback"></div>
+        <button id="nextBtn" class="primary hidden" onclick="nextQuestion()">Next Question ➜</button>
+        <button id="restartBtn" class="secondary hidden" onclick="restartGame()">Play Again</button>
+      </section>
+
+      <aside class="side-panel">
+        <h2>Progress</h2>
+        <div id="ladder" class="ladder"></div>
+      </aside>
+    </main>
+  </section>
+
+  <div id="confetti"></div>
+  <script src="script.js"></script>
+</body>
+</html>
